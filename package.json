@@ -1,0 +1,20 @@
+{
+  "name": "jimeng-api-mock-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "mock": "node server/mock-jimeng.js",
+    "gen": "node src/gen.js",
+    "gen:ages": "node src/gen-ages.js",
+    "gen:life-video": "node src/gen-life-video.js",
+    "sample-image": "node scripts/create-sample-image.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "form-data": "^4.0.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}

@@ -1,0 +1,6 @@
+file '/Users/xiangj3/dev/test/out/videos/seg01_6岁-12岁.mp4'
+file '/Users/xiangj3/dev/test/out/videos/seg02_12岁-18岁.mp4'
+file '/Users/xiangj3/dev/test/out/videos/seg03_18岁-25岁.mp4'
+file '/Users/xiangj3/dev/test/out/videos/seg04_25岁-40岁.mp4'
+file '/Users/xiangj3/dev/test/out/videos/seg05_40岁-60岁.mp4'
+file '/Users/xiangj3/dev/test/out/videos/seg06_60岁-80岁.mp4'
